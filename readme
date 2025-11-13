@@ -1,0 +1,61 @@
+Portfolio Personnel - Nolan Michot
+
+Ce dépôt contient le code source de mon protfolio, un site web moderne, adaptatif et thématique, conçu pour présenter mes projets, mes compétences en développement, et mon parcours professionnel.
+
+Le projet est construit en utilisant des technologies web front-end standard (HTML, CSS, JavaScript) et est packagé avec l'outil de construction rapide Vite.
+
+ Technologies Utilisées
+
+HTML5 & CSS3 : Structure et mise en page.
+
+JavaScript (Vanilla) : Logique interactive, gestion des événements, et fonctionnalités de changement de thème/couleur.
+
+Vite : Outil de construction (bundler) ultra-rapide pour le développement local et la mise en production.
+
+Font Awesome (ou autre) : Icônes pour les réseaux sociaux, les sections de compétences et les cartes de projet.
+
+Polices Web : Utilisation de polices modernes comme Poppins et Montserrat.
+
+
+
+ Installation et Démarrage
+
+Ce projet nécessite Node.js pour fonctionner.
+
+ Cloner le dépôt
+
+Commencez par cloner ce dépôt sur votre machine locale :
+
+git clone git@github.com:Ice-S-pice/portoflio.git
+
+
+ Installer les dépendances
+
+Installez les dépendances nécessaires au développement (seulement vite dans ce cas, car les autres sont en vanilla JS/CSS) :
+
+npm install
+
+
+ Démarrage Local 
+
+Pour lancer le serveur de développement local fourni par Vite.
+
+npm run dev
+
+
+Le portfolio sera disponible à l'adresse suivante (généralement) : http://localhost:5173/
+
+ Construction pour la Production
+
+Lorsque vous êtes prêt à déployer le site, utilisez la commande de construction. Cela va optimiser et minifier tous les fichiers (HTML, CSS, JS) dans un dossier dist/.
+
+npm run build
+
+
+Le contenu du dossier dist est prêt à être hébergé sur n'importe quel service de déploiement statique (Netlify, Vercel, GitHub Pages, etc.).
+
+ Prévisualisation de la Construction (Optionnel)
+
+Vous pouvez localement prévisualiser le résultat de la construction dist pour vous assurer que tout fonctionne correctement avant le déploiement :
+
+npm run preview
